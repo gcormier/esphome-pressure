@@ -26,6 +26,7 @@ logger:
 api:
 
 ota:
+  - platform: esphome
 
 i2c:
   sda: 6
@@ -33,9 +34,20 @@ i2c:
   scan: true
   id: bus_a
 
+# XGZP6899D datasheet V3.x revision (address 0x58, new register map); not in ESPHome yet
+external_components:
+  - source:
+      type: local
+      path: components
+    components: [xgzp6899d_v3]
+
 sensor:
-  - platform: xgzp68xx
-    k_value: 8192   # 8192 for +/- 0.5kPa sensor
+  # Older XGZP6899D revisions (address 0x6D) use the stock component instead:
+  # - platform: xgzp68xx
+  #   k_value: 8192   # 8192 for +/- 0.5kPa sensor
+  - platform: xgzp6899d_v3
+    pressure_min: -500   # Pa, +/- 0.5kPa sensor
+    pressure_max: 500
     temperature:
       name: "press Temperature"
     pressure:
