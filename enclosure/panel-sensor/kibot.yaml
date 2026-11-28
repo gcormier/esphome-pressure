@@ -1,0 +1,65 @@
+kibot:
+  version: 1
+
+# Enclosure end panel: 2-layer FR4, no components, no drills (every hole is
+# routed on Edge.Cuts). Same file in every enclosure/panel-*/ directory.
+
+outputs:
+  - name: JLCPCB_gerbers
+    comment: Gerbers compatible with JLCPCB
+    type: gerber
+    dir: gerbers
+    options:
+      exclude_edge_layer: true
+      exclude_pads_from_silkscreen: true
+      tent_vias: true
+      use_protel_extensions: true
+      create_gerber_job_file: false
+      disable_aperture_macros: true
+      gerber_precision: 4.6
+      use_gerber_x2_attributes: false
+      use_gerber_net_attributes: false
+      line_width: 0.1
+      subtract_mask_from_silk: true
+    layers:
+      - F.Cu
+      - B.Cu
+      - F.SilkS
+      - B.SilkS
+      - F.Mask
+      - B.Mask
+      - Edge.Cuts
+
+  - name: ZipOutputs
+    comment: ZIP file for JLCPCB
+    type: compress
+    # Not at the top level: kicad-jobs attaches top-level *.zip to releases, and
+    # fab files stay in the Actions artifacts only (same as modules/).
+    dir: JLCPCB
+    options:
+      output: '%f-gerbers.zip'
+      files:
+        - from_output: JLCPCB_gerbers
+          dest: /
+
+  - name: Outline_DXF
+    comment: 'Panel outline and cutouts (Edge.Cuts) for CNC / laser / 3D printing'
+    type: dxf
+    dir: dxf
+    options:
+      metric_units: true
+      polygon_mode: false
+      plot_sheet_reference: false
+    layers:
+      - Edge.Cuts
+
+  - name: PDF_Print
+    comment: 'Panel drawing: outline, cutouts, silkscreen and the Dwgs.User review notes'
+    type: pdf
+    dir: ./
+    options:
+      plot_sheet_reference: false
+    layers:
+      - layer: Edge.Cuts
+      - layer: F.SilkS
+      - layer: Dwgs.User
