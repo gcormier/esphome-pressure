@@ -74,9 +74,17 @@ The following are based on feedback from users. If you would like to contribute 
 |2mm ID, 4mm OD silicone|Pure Silicone Tubing, 2mm ID x 4mm OD High Temp Food Grade Tube Pure Silicone Hose Tube|Works well|
 |3mm ID, 5mm OD silicone| | Too loose! Do not use|
 
-## GPIO Breakout
-There are now GPIO's broken out on a 2.54mm (0.1") header. The i2c bus is also broken out.
-These are all 3.3V logic pins, be careful not to source too much current from the power pins.
+## I²C access
+The main board no longer has GPIO or I²C headers; the bus (SDA GPIO6, SCL GPIO7, 3.3 V logic) now goes only to the
+sensor module connector (J6, SDA pin 4, SCL pin 5; see [interface/INTERFACE.md](interface/INTERFACE.md)).
+
+The hybrid module has a row of bottom-side SMD test pads (J2, 2.54 mm pitch) for pogo pins:
+
+| Pad | 1 | 2 | 3 | 4 | 5 |
+|-----|---|---|---|---|---|
+| Signal | GND | SCL | +3V3 | SDA | GND |
+
+Power and ground are symmetric, so a reversed fixture is harmless; it only swaps SDA and SCL.
 
 ## Absolute pressure
 If you want to change the sensor to an absolute pressure sensor, the XGZP6887D appears to be footprint compatible. The code should also work, but 
