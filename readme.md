@@ -1,4 +1,6 @@
-<img  src="images/render-module.png" width=60% />
+| SDP810 module | XGZP6899D module | Carrier only |
+|:---:|:---:|:---:|
+| <img src="images/render-sdp810.png" /> | <img src="images/render-xgzp6899d.png" /> | <img src="images/render-ISO.png" /> |
 
 # esphome-pressure
 Purchase via <a href="https://tinkertown.ca/products/esphome-pressure">my online store</a>.
