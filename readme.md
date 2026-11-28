@@ -105,6 +105,25 @@ The following are based on feedback from users, all on the XGZP6899D ports. If y
 |1/16" ID, 1/8" OD silicone|1/16" ID x 1/8" OD Pure Thin Silicone Tubing Food Grade Pure Silicon Tube High Temp Home Brewing Winemaking Silicone Hose Tubing, 26.25ft Length|Very tight fit, suggest other sizes|
 |3mm ID, 5mm OD silicone| | Too loose! Do not use|
 
+### Tube placement
+For filter monitoring you want **static** pressure on each side of the filter: HIGH port upstream (dirty side), LOW port downstream (clean side).
+
+![Filter tube placement](images/filter-tube-placement.svg)
+
+- **Basic:** drill a small hole, push the tube in until it is flush with the inside of the duct wall, and seal around it with duct seal. Don't let the tube stick into the airflow; that skews the reading.
+- **Better:** static pressure tips (also sold as static pressure probes). The nose is closed and points upstream; small side holes sense static pressure. These are not pitot tubes, which read total pressure.
+- Keep ports away from bends, transitions and the filter face where you can. Once installed, don't move them: what matters is the change from your clean-filter baseline.
+
+Static pressure tips are mostly sold as manometer accessories. Sample Amazon (.com/.ca) keywords:
+
+| Keywords | Comments |
+|----------|----------|
+| `Fieldpiece ASP2 static pressure probes` | 2-pack, magnetic. The one linked in [#8](https://github.com/gcormier/esphome-pressure/issues/8) |
+| `Dwyer A-303 static pressure tip` | Single tip, magnetic |
+| `magnetic static pressure probe HVAC manometer` | Generic 2-packs, often much cheaper |
+
+The tips' barbs are usually sized for manometer hose (around 3/16" to 1/4"), larger than the tubing recommended above, so plan on a short piece of larger tube or a barbed reducer between them.
+
 ## I²C access
 The I²C bus (SDA GPIO6, SCL GPIO7, 3.3 V logic) runs to the sensor module connector J6 (SDA pin 4, SCL pin 5; see
 [interface/INTERFACE.md](interface/INTERFACE.md)).
