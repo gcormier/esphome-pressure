@@ -38,16 +38,29 @@ i2c:
   id: bus_a
 
 sensor:
-  ## Keep ONE of the two blocks below, matching the sensor fitted on your module.
+  ## Keep ONE of the three blocks below, matching the sensor fitted on your module.
+  ## Not sure which XGZP you have? The boot log's I2C scan shows 0x58 (new) or 0x6D (old).
 
-  ## XGZP6899D
+  ## XGZP6899D, current parts (XGZP6899DC..., datasheet V3.2+, I2C 0x58).
+  ## Needs ESPHome 2026.11.0 or later.
   - platform: xgzp68xx
-    k_value: 8192   # 8192 for +/- 0.5kPa sensor, see the datasheet for others
+    variant: xgzp6899dc
+    pressure_min: -500   # Pa; the rated range of your part, eg -500/500 for +/- 0.5kPa
+    pressure_max: 500
     temperature:
       name: "press Temperature"
     pressure:
       name: "press diff pressure"
     update_interval: 5s
+
+  ## XGZP6899D, older parts (I2C 0x6D), as found on earlier builds.
+  # - platform: xgzp68xx
+  #   k_value: 8192   # 8192 for +/- 0.5kPa sensor, see the datasheet for others
+  #   temperature:
+  #     name: "press Temperature"
+  #   pressure:
+  #     name: "press diff pressure"
+  #   update_interval: 5s
 
   ## SDP810 - https://esphome.io/components/sensor/sdp3x/
   # - platform: sdp3x
