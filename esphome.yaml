@@ -17,16 +17,20 @@ captive_portal:
 
 # Enable logging
 logger:
-  # Use the ESP32-C3-MINI's native USB port for serial logging. Comment this out if you want to use the pin header.
-  # Seems buggy.
+  # Use the ESP32-C3-MINI's native USB port for serial logging.
   hardware_uart: USB_SERIAL_JTAG
 
 
-# Enable Home Assistant API
+# Enable Home Assistant API. OTA reuses this key.
 api:
+  encryption:
+    key: !secret api_encryption_key
 
 ota:
+  - platform: esphome
+    encryption:
 
+# Sensor module I2C bus (SFP connector J6)
 i2c:
   sda: 6
   scl: 7
@@ -34,20 +38,28 @@ i2c:
   id: bus_a
 
 sensor:
+  ## Keep ONE of the two blocks below, matching the sensor fitted on your module.
+
+  ## XGZP6899D
   - platform: xgzp68xx
-    k_value: 8192   # 8192 for +/- 0.5kPa sensor
+    k_value: 8192   # 8192 for +/- 0.5kPa sensor, see the datasheet for others
     temperature:
       name: "press Temperature"
     pressure:
       name: "press diff pressure"
     update_interval: 5s
-    
 
-##  Below is needed if you are using a DS18B20 temperature sensor. Otherwise, you can remove
+  ## SDP810 - https://esphome.io/components/sensor/sdp3x/
+  # - platform: sdp3x
+  #   address: 0x25   # SDP8xx address; the component defaults to 0x21 (SDP3x)
+  #   name: "press diff pressure"
+  #   update_interval: 5s
+
+  ##  Below is needed if you are using a DS18B20 temperature sensor. Otherwise, you can remove
   # How to find your sensor ID
   # https://esphome.io/components/one_wire#one-wire
   - platform: dallas_temp
-    address: 0x9f00000e4a42eb28 # You ned to put your sensor ID in here
+    address: 0x9f00000e4a42eb28 # You need to put your sensor ID in here
     name: "mysensor"
 
 one_wire:
