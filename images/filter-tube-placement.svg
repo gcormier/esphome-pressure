@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 790" width="900" height="790" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#3b82f6"/>
+    </marker>
+    <marker id="pointer" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <pattern id="pleat" width="12" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0,0 L12,8 L0,16" fill="none" stroke="#9a7b2f" stroke-width="1.5"/>
+    </pattern>
+    <g id="duct">
+      <!-- duct walls -->
+      <rect x="60" y="200" width="780" height="120" fill="#f3f4f6" stroke="#374151" stroke-width="4"/>
+      <!-- filter -->
+      <rect x="432" y="198" width="36" height="124" fill="#fde68a" stroke="#9a7b2f" stroke-width="2"/>
+      <rect x="436" y="200" width="28" height="120" fill="url(#pleat)"/>
+      <text x="450" y="345" text-anchor="middle" font-weight="bold">Filter</text>
+      <!-- airflow -->
+      <line x1="80" y1="290" x2="180" y2="290" stroke="#3b82f6" stroke-width="3" marker-end="url(#arrow)"/>
+      <line x1="300" y1="290" x2="400" y2="290" stroke="#3b82f6" stroke-width="3" marker-end="url(#arrow)"/>
+      <line x1="500" y1="290" x2="600" y2="290" stroke="#3b82f6" stroke-width="3" marker-end="url(#arrow)"/>
+      <line x1="720" y1="290" x2="820" y2="290" stroke="#3b82f6" stroke-width="3" marker-end="url(#arrow)"/>
+      <text x="80" y="345" fill="#1d4ed8">Return air (from house)</text>
+      <text x="820" y="345" fill="#1d4ed8" text-anchor="end">To blower</text>
+      <!-- device -->
+      <rect x="380" y="50" width="140" height="56" rx="6" fill="#111827"/>
+      <text x="450" y="76" text-anchor="middle" fill="#fff" font-weight="bold">esphome-pressure</text>
+      <text x="415" y="98" text-anchor="middle" fill="#fff" font-size="12">HIGH</text>
+      <text x="485" y="98" text-anchor="middle" fill="#fff" font-size="12">LOW</text>
+      <rect x="409" y="106" width="12" height="10" fill="#6b7280"/>
+      <rect x="479" y="106" width="12" height="10" fill="#6b7280"/>
+      <!-- tubes -->
+      <path d="M415,116 C415,160 220,140 220,186" fill="none" stroke="#10b981" stroke-width="6" stroke-linecap="round"/>
+      <path d="M485,116 C485,160 680,140 680,186" fill="none" stroke="#10b981" stroke-width="6" stroke-linecap="round"/>
+      <text x="232" y="178" fill="#047857" font-size="12">upstream (dirty side)</text>
+      <text x="668" y="178" fill="#047857" font-size="12" text-anchor="end">downstream (clean side)</text>
+    </g>
+  </defs>
+
+  <rect width="900" height="790" fill="#ffffff"/>
+
+  <!-- ============ Option A: basic ============ -->
+  <text x="30" y="32" font-size="20" font-weight="bold">A. Basic: drilled hole, tube flush with wall, duct seal</text>
+  <use href="#duct"/>
+  <!-- tube ends flush with inner wall -->
+  <line x1="220" y1="186" x2="220" y2="202" stroke="#10b981" stroke-width="6"/>
+  <line x1="680" y1="186" x2="680" y2="202" stroke="#10b981" stroke-width="6"/>
+  <!-- duct seal blobs -->
+  <ellipse cx="220" cy="192" rx="22" ry="11" fill="#9ca3af" stroke="#4b5563"/>
+  <ellipse cx="680" cy="192" rx="22" ry="11" fill="#9ca3af" stroke="#4b5563"/>
+  <!-- callouts -->
+  <line x1="120" y1="235" x2="198" y2="196" stroke="#444" stroke-width="1.2" marker-end="url(#pointer)"/>
+  <text x="70" y="252" font-size="12">duct seal around tube</text>
+  <line x1="740" y1="240" x2="684" y2="205" stroke="#444" stroke-width="1.2" marker-end="url(#pointer)"/>
+  <text x="700" y="257" font-size="12">tube end flush with</text>
+  <text x="700" y="272" font-size="12">inner wall, not poking in</text>
+
+  <!-- divider -->
+  <line x1="30" y1="372" x2="870" y2="372" stroke="#d1d5db" stroke-width="2" stroke-dasharray="6 6"/>
+
+  <!-- ============ Option B: static pressure tips ============ -->
+  <text x="30" y="412" font-size="20" font-weight="bold">B. Better: static pressure tips (probes)</text>
+  <use href="#duct" y="380"/>
+  <!-- probe 1: stem down, nose turned upstream (left) -->
+  <g stroke="#6b7280" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M220,566 L220,630 L176,630"/>
+    <path d="M680,566 L680,630 L636,630"/>
+  </g>
+  <!-- closed rounded noses -->
+  <circle cx="174" cy="630" r="4" fill="#4b5563"/>
+  <circle cx="634" cy="630" r="4" fill="#4b5563"/>
+  <!-- side holes -->
+  <g fill="#111827">
+    <circle cx="192" cy="627" r="1.6"/><circle cx="200" cy="627" r="1.6"/>
+    <circle cx="652" cy="627" r="1.6"/><circle cx="660" cy="627" r="1.6"/>
+  </g>
+  <!-- mounting bases / magnets -->
+  <rect x="204" y="570" width="32" height="12" rx="3" fill="#374151"/>
+  <rect x="664" y="570" width="32" height="12" rx="3" fill="#374151"/>
+  <!-- callouts -->
+  <line x1="150" y1="617" x2="169" y2="627" stroke="#444" stroke-width="1.2" marker-end="url(#pointer)"/>
+  <text x="68" y="600" font-size="12">closed nose points</text>
+  <text x="68" y="613" font-size="12">upstream, into the air</text>
+  <line x1="708" y1="612" x2="664" y2="625" stroke="#444" stroke-width="1.2" marker-end="url(#pointer)"/>
+  <text x="712" y="603" font-size="12">small side holes</text>
+  <text x="712" y="616" font-size="12">sense static pressure</text>
+
+  <!-- notes -->
+  <g font-size="13" fill="#374151">
+    <text x="30" y="772">Keep ports away from bends, transitions and the filter face where you can. Never move them: readings are relative to your clean-filter baseline.</text>
+  </g>
+</svg>
