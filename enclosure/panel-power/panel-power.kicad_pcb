@@ -1,0 +1,785 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(title_block
+		(title "esphome-pressure power end panel (Hammond 1593V)")
+		(company "esphome-pressure")
+		(comment 1 "Faces the J1/J4/J5 edge of the main board (board Y=39.33)")
+		(comment 2 "Cutouts = part body + 0.4 mm; USB = 12.8 x 7.0 plug-overmold clearance")
+	)
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+	)
+	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(aux_axis_origin 100 109.94)
+		(grid_origin 100 109.94)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits no)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 0)
+			(scaleselection 1)
+			(outputdirectory "gerber")
+		)
+	)
+	(net 0 "")
+	(gr_line
+		(start 100.5 109.94)
+		(end 197.44 109.94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "59f4da92-756e-51c4-b619-335c97fe1ee3")
+	)
+	(gr_line
+		(start 197.44 80)
+		(end 100.5 80)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "53aac1e0-972c-524a-8909-7907de8af87b")
+	)
+	(gr_line
+		(start 197.94 109.44)
+		(end 197.94 80.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "03b50993-064e-584d-a401-3a15852ff4d2")
+	)
+	(gr_line
+		(start 100 80.5)
+		(end 100 109.44)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "dedf57fa-807e-5ff6-b0bd-61eefbe375cd")
+	)
+	(gr_arc
+		(start 197.44 109.94)
+		(mid 197.794 109.794)
+		(end 197.94 109.44)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "edb9a896-b1f9-5892-891e-3b32f1cec01b")
+	)
+	(gr_arc
+		(start 197.94 80.5)
+		(mid 197.794 80.1464)
+		(end 197.44 80)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8caeba17-cab6-5bf4-87c0-27df24a80cab")
+	)
+	(gr_arc
+		(start 100.5 80)
+		(mid 100.146 80.1464)
+		(end 100 80.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7f73920e-423e-5ec2-881a-a2031b8964f7")
+	)
+	(gr_arc
+		(start 100 109.44)
+		(mid 100.146 109.794)
+		(end 100.5 109.94)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "240d80f3-56d8-5d11-81ab-9a962a04be61")
+	)
+	(gr_line
+		(start 99 102.77)
+		(end 106 102.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "02b1c203-6762-5edc-bba2-cc19d902e190")
+	)
+	(gr_text "main PCB top z=7.05"
+		(at 98.5 102.77 0)
+		(layer "Dwgs.User")
+		(uuid "fa5c1973-6025-585d-b373-9e364b09b191")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify right)
+		)
+	)
+	(gr_line
+		(start 99 104.37)
+		(end 106 104.37)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "d26880a8-fc11-581f-b3bb-df02881d1d43")
+	)
+	(gr_text "main PCB bottom z=5.45"
+		(at 98.5 104.37 0)
+		(layer "Dwgs.User")
+		(uuid "cab10a28-2aa2-59be-8d84-5b53e511e99d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify right)
+		)
+	)
+	(gr_line
+		(start 99 109.82)
+		(end 106 109.82)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "72f35741-d9b8-5d0e-9b54-9c6412bc8316")
+	)
+	(gr_text "inside floor z=0.00"
+		(at 98.5 109.82 0)
+		(layer "Dwgs.User")
+		(uuid "cbf9cc38-fc1c-5f33-a55c-b42ed5fbb324")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify right)
+		)
+	)
+	(gr_line
+		(start 99 80.12)
+		(end 106 80.12)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "f9b0c94b-52b0-5728-abb0-b3286267ef6d")
+	)
+	(gr_text "inside lid z=29.70"
+		(at 98.5 80.12 0)
+		(layer "Dwgs.User")
+		(uuid "b45a0b11-ec04-5aa5-a2aa-645943d3e708")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "JLCJLCJLCJLC"
+		(at 148.97 106.82 0)
+		(layer "B.SilkS")
+		(uuid "785aabb3-de80-581c-866c-e7e9d114b6be")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "Hammond 1593V end panel (power / USB / 1-wire side), 97.94 x 29.94 (stock panel 1.8 thick), viewed from outside"
+		(at 148.97 112.94 0)
+		(layer "Dwgs.User")
+		(uuid "8545a8b0-a451-5838-ae5b-db83959614d9")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "Source: hammfg.com 1593V drawing REV 29.06.2023. Generated by enclosure/tools/gen_panels.py - see enclosure/README.md"
+		(at 148.97 114.94 0)
+		(layer "Dwgs.User")
+		(uuid "34c56cfa-7b74-5edd-87ff-e9df7177a71b")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_line
+		(start 171.219 103.17)
+		(end 180.029 103.17)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "37c9fce7-3dfc-5928-b99d-e5b2242f4c04")
+	)
+	(gr_line
+		(start 180.029 94.82)
+		(end 171.219 94.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ef190261-cbb5-55f0-845e-0d65ed0960b8")
+	)
+	(gr_line
+		(start 180.529 102.67)
+		(end 180.529 95.32)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "64e821ed-6982-5b75-91ef-fe3fe4de98fb")
+	)
+	(gr_line
+		(start 170.719 95.32)
+		(end 170.719 102.67)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "fb48ac07-7d05-5fb4-b967-51fc4b579bc9")
+	)
+	(gr_arc
+		(start 180.029 103.17)
+		(mid 180.383 103.024)
+		(end 180.529 102.67)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3cb60a56-d012-5a6c-8b35-7c9ed29fa504")
+	)
+	(gr_arc
+		(start 180.529 95.32)
+		(mid 180.383 94.9664)
+		(end 180.029 94.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "db608028-0a8e-58ae-8f0d-57de000fd812")
+	)
+	(gr_arc
+		(start 171.219 94.82)
+		(mid 170.866 94.9664)
+		(end 170.719 95.32)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5466e708-017f-5ff9-a7c2-de8de1236494")
+	)
+	(gr_arc
+		(start 170.719 102.67)
+		(mid 170.866 103.024)
+		(end 171.219 103.17)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a27b5404-7044-5092-869f-86f80b77ced7")
+	)
+	(gr_line
+		(start 171.119 102.77)
+		(end 180.129 102.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "d0b93722-0ff2-5505-89ad-963f0edc7c93")
+	)
+	(gr_line
+		(start 180.129 95.22)
+		(end 171.119 95.22)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "db2ebe07-c706-5111-82ac-fc9e3ee96d68")
+	)
+	(gr_line
+		(start 180.129 102.77)
+		(end 180.129 95.22)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "1be56645-5aa4-558a-bdbb-944ce7ae968c")
+	)
+	(gr_line
+		(start 171.119 95.22)
+		(end 171.119 102.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "cb8dfbf1-987f-5ebf-a0e1-8b15a3f22f4f")
+	)
+	(gr_text "24VAC"
+		(at 175.624 92.62 0)
+		(layer "F.SilkS")
+		(uuid "b9350564-e2d8-5fc1-b20b-f07092368392")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.25)
+				(bold yes)
+			)
+		)
+	)
+	(gr_line
+		(start 117.775 103.17)
+		(end 130.395 103.17)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "08fa7c03-1bab-5abf-b6fc-58d53cb641db")
+	)
+	(gr_line
+		(start 130.395 94.82)
+		(end 117.775 94.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "063bb529-0675-55bd-8080-634e21198c05")
+	)
+	(gr_line
+		(start 130.895 102.67)
+		(end 130.895 95.32)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b9f8014e-cb37-54ab-8250-d0eb191960db")
+	)
+	(gr_line
+		(start 117.275 95.32)
+		(end 117.275 102.67)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0b5775d3-305c-5895-b6d4-6b09bdb1ee7d")
+	)
+	(gr_arc
+		(start 130.395 103.17)
+		(mid 130.749 103.024)
+		(end 130.895 102.67)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9c5a4737-234d-5d65-ad8a-3bd98ac0cde3")
+	)
+	(gr_arc
+		(start 130.895 95.32)
+		(mid 130.749 94.9664)
+		(end 130.395 94.82)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "27eb9589-3842-53a5-bd0b-75a9c96465b5")
+	)
+	(gr_arc
+		(start 117.775 94.82)
+		(mid 117.421 94.9664)
+		(end 117.275 95.32)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "032edfa2-bea5-546e-90b4-b97e5e4e4ea7")
+	)
+	(gr_arc
+		(start 117.275 102.67)
+		(mid 117.421 103.024)
+		(end 117.775 103.17)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f199b057-0962-5b22-b2ee-5250856ebb5c")
+	)
+	(gr_line
+		(start 117.675 102.77)
+		(end 130.495 102.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "31fe8059-6e9f-5643-a973-3a77c865dc19")
+	)
+	(gr_line
+		(start 130.495 95.22)
+		(end 117.675 95.22)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "ff2c6a74-3239-5338-aef1-438ecc7d0dc9")
+	)
+	(gr_line
+		(start 130.495 102.77)
+		(end 130.495 95.22)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "5dba5a49-565e-5766-bbd4-9e0f13b1ace3")
+	)
+	(gr_line
+		(start 117.675 95.22)
+		(end 117.675 102.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "8542e7b7-6c1b-5e00-b6b9-9525296e98e7")
+	)
+	(gr_text "1-WIRE TEMP"
+		(at 124.085 90.22 0)
+		(layer "F.SilkS")
+		(uuid "68713059-4685-5f6b-a602-05354b32a745")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.25)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "3V"
+		(at 120.275 92.92 0)
+		(layer "F.SilkS")
+		(uuid "65a9e2d0-850a-58f0-a36b-b0145a19b06e")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "SIG"
+		(at 124.085 92.92 0)
+		(layer "F.SilkS")
+		(uuid "2c07a810-32e4-521c-a7b2-e8fd8581a84e")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_text "GND"
+		(at 127.895 92.92 0)
+		(layer "F.SilkS")
+		(uuid "bb48cc1d-e509-5791-a7cb-b4a24948936f")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.18)
+			)
+		)
+	)
+	(gr_line
+		(start 137.312 104.615)
+		(end 143.113 104.615)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1a2efc18-adb2-54cb-863f-a9acdbc773d6")
+	)
+	(gr_line
+		(start 143.113 97.615)
+		(end 137.312 97.615)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "be8f9fec-1321-58ff-a424-6664fdfee20d")
+	)
+	(gr_arc
+		(start 143.113 104.615)
+		(mid 145.587 103.59)
+		(end 146.613 101.115)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7fc78d93-eea7-554a-9672-f1253346cdba")
+	)
+	(gr_arc
+		(start 146.613 101.115)
+		(mid 145.587 98.6401)
+		(end 143.113 97.615)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "009fe943-8f64-5d58-8e4e-58228ae124f0")
+	)
+	(gr_arc
+		(start 137.312 97.615)
+		(mid 134.838 98.6401)
+		(end 133.812 101.115)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8eacac71-6fe6-564b-86d4-034ac504268c")
+	)
+	(gr_arc
+		(start 133.812 101.115)
+		(mid 134.838 103.59)
+		(end 137.312 104.615)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1a665364-003e-5d7f-abb1-bb1897ff84df")
+	)
+	(gr_line
+		(start 135.743 102.77)
+		(end 144.683 102.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "863a53df-802a-56ad-bc2f-6d0a2a7f5fe1")
+	)
+	(gr_line
+		(start 144.683 99.46)
+		(end 135.743 99.46)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "a0bd36dc-00ff-5e28-a679-268c2f381e35")
+	)
+	(gr_line
+		(start 144.683 102.77)
+		(end 144.683 99.46)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "97c707e3-4e65-5a78-b045-dff4d2c24b43")
+	)
+	(gr_line
+		(start 135.743 99.46)
+		(end 135.743 102.77)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Dwgs.User")
+		(uuid "d0dfe4f4-fc01-577a-b139-638743310a5c")
+	)
+	(gr_text "USB"
+		(at 140.213 95.415 0)
+		(layer "F.SilkS")
+		(uuid "879859c7-56e0-551a-a02c-8c5ed31fbee4")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.25)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "esphome-pressure"
+		(at 158.57 87.82 0)
+		(layer "F.SilkS")
+		(uuid "de4ff2e7-cc0e-534b-aef4-fa38c12872d1")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.2)
+				(bold yes)
+			)
+		)
+	)
+	(gr_text "<<hash>>"
+		(at 158.57 90.22 0)
+		(layer "F.SilkS")
+		(uuid "0574a046-2edd-5a30-b1bd-239191d207ed")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
