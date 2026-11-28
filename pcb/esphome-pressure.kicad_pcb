@@ -7961,6 +7961,17 @@
 				(xyz -90 -0 90)
 			)
 		)
+		(model "${KIPRJMOD}/hybrid-module-TEMP.step"
+			(offset
+				(xyz -25.427 0 2.55)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "MountingHole:MountingHole_3.2mm_M3"
 		(layer "F.Cu")
