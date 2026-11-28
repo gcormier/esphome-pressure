@@ -131,6 +131,12 @@ The I²C bus (SDA GPIO6, SCL GPIO7, 3.3 V logic) runs to the sensor module conne
 On the hybrid module, the bus is exposed on J2, a row of five SMD test pads on the bottom side, labelled in silkscreen.
 The pads are small (1.8 mm diameter, 2.54 mm pitch) and are meant for pogo pins or a careful fine-tip probe, not a header.
 
+For a real connection, J3 at the far end of the hybrid module takes a 1x4 2.54 mm right-angle pin header (hand-soldered,
+not part of the JLCPCB assembly). Its pins point out past the module's far edge, so a Dupont or similar plug fits with the
+module installed. Pin order is SCL, SDA, 3V3, GND (the Qwiic/STEMMA QT sequence), labelled on both sides. A cable plugged in
+reversed puts 3V3 on the device's SDA and GND on its SCL; nothing is shorted. Trim the pin tails on the bottom to under 2 mm so they
+clear the main board.
+
 ![Hybrid module, bottom side](images/hybrid-bottom.png)
 
 Left to right as seen from the bottom (as in the render): GND, SDA, +3V3, SCL, GND.
