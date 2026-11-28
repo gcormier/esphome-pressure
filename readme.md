@@ -46,7 +46,7 @@ The USB-C port can be used to program. The first time, the reset button must be 
 The PCB fits inside a [Hammond 1593V](https://www.hammfg.com/part/1593V) case (any colour), mounted with #4 x 1/4" self-tapping screws (Hammond 1593ATS50). The sensor module plugs into the SFP connector inside the case.
 Faceplates for the end panels are in [enclosure/](enclosure/). You can fab them as PCBs, or use the outlines to cut (CNC/laser) or 3D-print them.
 The power-end panel is always needed. The sensor-end panel is for the XGZP6899D module, whose barbs come out the end.
-The SDP810's barbs point up and are taller than the case, so an SDP810 build needs two ~6mm holes in the lid (positions in [enclosure/README.md](enclosure/README.md)) and uses the stock blank panel on the sensor end.
+The SDP810's barbs point up and are taller than the case, so an SDP810 build needs two ~6mm holes in the lid (printable drill template: [enclosure/lid-sdp810/lid-sdp810.pdf](enclosure/lid-sdp810/lid-sdp810.pdf)) and uses the stock blank panel on the sensor end.
 Assembly order: plug in the module, fit both panels onto the board, then lower the whole stack into the base. You can superglue some magnets in the case to have it stick to your HVAC system.
 
 ### Setup guide

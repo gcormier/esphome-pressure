@@ -144,8 +144,17 @@ then stick out about 2 mm, and the hoses go on from outside:
 | Low | 177.72, 81.01 | +21.29, +17.68 |
 
 "+" along the 98 mm axis is toward the SFP connector end (board +X). Suggested hole: dia 6.0 for
-the barb alone, or a bigger hole if the hose has to pass through. The lid has a 0.75 mm label inlay
-(92 x 51). These positions are not checked on a real box. Another option is a module that
+the barb alone, or a bigger hole if the hose has to pass through. These positions are not checked
+on a real box.
+
+**Drill template:** [`lid-sdp810/lid-sdp810.pdf`](lid-sdp810/lid-sdp810.pdf) (also `.svg`, and
+`.dxf` with origin at the lid centre, Y up). Print it at 100 %; the 100 mm bar on the page
+checks the scale. Both holes fall inside the lid's label inlay (92 x 51 x 0.75 deep, centred,
+drawing TOP VIEW). So cut the template on the solid inlay line and drop it into the recess. It
+registers itself. Turn it so "SENSOR PANEL SIDE" faces the sensor panel and "SFP / MODULE END"
+faces the module end, then centre-punch and drill. The HIGH/LOW labels inherit assumption 8.
+Regenerate the template with `python3 enclosure/tools/gen_lid_template.py`; it reads the hole
+positions from `gen_panels.py`. The PDF needs reportlab. Another option is a module that
 mounts the SDP810 lower or tilted.
 
 ## Assembly order
