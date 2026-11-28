@@ -1,4 +1,4 @@
-<img  src="images/render-ISO.png" width=60% />
+<img  src="images/render-module.png" width=60% />
 
 # esphome-pressure
 Purchase via <a href="https://tinkertown.ca/products/esphome-pressure">my online store</a>.
