@@ -15,8 +15,11 @@ The current module (`hybrid`) takes either sensor below. Fit one, never both: th
 
 | Sensor | ESPHome platform | I²C address | Notes |
 |--------|------------------|-------------|-------|
-| XGZP6899D | [`xgzp68xx`](https://esphome.io/components/sensor/xgzp68xx/) | 0x6D | Range set by part number; I use +/- 0.5kPa (about 2"). Accuracy +/- 2%. Set `k_value` to match. Also reports temperature. |
+| XGZP6899D (current, part numbers `XGZP6899DC...`) | [`xgzp68xx`](https://esphome.io/components/sensor/xgzp68xx/) with `variant: xgzp6899dc` | 0x58 | What you get if you buy one now. Range set by part number; I use +/- 0.5kPa (about 2"). Set `pressure_min`/`pressure_max` to the rated range in Pa. Accuracy +/- 2%. Also reports temperature. Needs ESPHome 2026.11.0 or later. |
+| XGZP6899D (older) | [`xgzp68xx`](https://esphome.io/components/sensor/xgzp68xx/) | 0x6D | Fitted on earlier boards. Same package and range options, different I²C interface. Set `k_value` to match the range (8192 for +/- 0.5kPa). Also reports temperature. |
 | Sensirion SDP810 | [`sdp3x`](https://esphome.io/components/sensor/sdp3x/) | 0x25 | Comes in 125Pa and 500Pa ranges. Use the SDP810 (tube ports), not the SDP811 (address 0x26). Better accuracy and lower offset than the XGZP. Screws down to the main board. Also reports temperature. |
+
+CFSensor sells both XGZP versions under the same XGZP6899D name, so check the part number or the I²C scan in the boot log (`scan: true` is on in the sample config): 0x58 is the current part, 0x6D the older one.
 
 Most HVAC systems are designed to have a pressure drop of 0.1" (0.025kPa), so either range is plenty.
 
@@ -55,7 +58,7 @@ Assembly order: plug in the module, fit both panels onto the board, then lower t
 1. While holding the button, plug in the USB-C cable to your computer. This will put the device into programming mode. Holding the button
 is only required the first time you flash the firmware, or if you really mess something up. Future updates can be done over WiFi, or without
 needing to push the button.
-2. Flash esphome using the sample [esphome.yaml](esphome.yaml) file. Keep the sensor block that matches your module (XGZP6899D or SDP810) and delete the other.
+2. Flash esphome using the sample [esphome.yaml](esphome.yaml) file. Keep the sensor block that matches your sensor (current XGZP6899D, older XGZP6899D, or SDP810) and delete the others.
 You will need to change the wifi settings to match your network and set an API encryption key. You can use
 a [secrets.yaml](https://esphome.io/guides/faq.html) file to keep these out of the main file, or you can hardcode them into
 the main file.
@@ -65,6 +68,9 @@ the main file.
 ```
 sensor:
   - platform: xgzp68xx
+    variant: xgzp6899dc   # older 0x6D parts: k_value: 8192 instead of these three lines
+    pressure_min: -500
+    pressure_max: 500
     temperature:
         name: "Temperature"
     pressure:
@@ -136,7 +142,7 @@ The pads are small (1.8 mm diameter, 2.54 mm pitch) and are meant for pogo pins 
 Left to right as seen from the bottom (as in the render): GND, SDA, +3V3, SCL, GND.
 
 ## Absolute pressure
-If you want an absolute pressure sensor, the XGZP6887D appears to be footprint compatible with the XGZP6899D site on the hybrid module. The code should also work, but
+If you want an absolute pressure sensor, the XGZP6887D appears to be footprint compatible with the XGZP6899D site on the hybrid module. The code should also work on the older-style (0x6D) parts, but
 you will need to set your K value according to the datasheet. A dedicated module is another option; see [Sensor modules](#sensor-modules).
 
 Please see https://github.com/gcormier/esphome-pressure/discussions/12 for more discussion and leave a comment if you are using it successfully.
