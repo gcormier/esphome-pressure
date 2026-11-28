@@ -89,14 +89,18 @@ The SDP810 also reports temperature, but the `sdp3x` component only exposes pres
 See the [ESPHome sdp3x page](https://esphome.io/components/sensor/sdp3x/) for the other options (eg `measurement_mode`).
 
 ## Hose/tubing
-The following are based on feedback from users. If you would like to contribute something you've found to work well, please let me know via pull request, GitHub issue, or email.
-These were all tested on the XGZP6899D ports. The SDP810 ports are a different size, so check its dimension drawing (datasheet section 7.2) before choosing tubing.
+
+### SDP810
+Follow Sensirion's guidance: **4mm inner diameter silicone tube**, pushed onto the barbs that come out through the lid.
+
+### XGZP6899D
+The following are based on feedback from users, all on the XGZP6899D ports. If you would like to contribute something you've found to work well, please let me know via pull request, GitHub issue, or email.
 
 | Size/Material | Sample Amazon Keywords | Comments |
 |------|----------|----------|
+|2mm ID, 4mm OD silicone|Pure Silicone Tubing, 2mm ID x 4mm OD High Temp Food Grade Tube Pure Silicone Hose Tube|Works well. Recommended; the sensor-end panel holes are sized for it|
 |2.5mm ID, 4mm OD polyurethane|Pneumatic Tubing - Polyurethane Air Compressor Hose Pipe, Apply to Air Line Transfer (4mm OD 2.5mm ID)|Works well, a bit stiff|
 |1/16" ID, 1/8" OD silicone|1/16" ID x 1/8" OD Pure Thin Silicone Tubing Food Grade Pure Silicon Tube High Temp Home Brewing Winemaking Silicone Hose Tubing, 26.25ft Length|Very tight fit, suggest other sizes|
-|2mm ID, 4mm OD silicone|Pure Silicone Tubing, 2mm ID x 4mm OD High Temp Food Grade Tube Pure Silicone Hose Tube|Works well|
 |3mm ID, 5mm OD silicone| | Too loose! Do not use|
 
 ## Absolute pressure
