@@ -105,6 +105,17 @@ The following are based on feedback from users, all on the XGZP6899D ports. If y
 |1/16" ID, 1/8" OD silicone|1/16" ID x 1/8" OD Pure Thin Silicone Tubing Food Grade Pure Silicon Tube High Temp Home Brewing Winemaking Silicone Hose Tubing, 26.25ft Length|Very tight fit, suggest other sizes|
 |3mm ID, 5mm OD silicone| | Too loose! Do not use|
 
+## I²C access
+The I²C bus (SDA GPIO6, SCL GPIO7, 3.3 V logic) runs to the sensor module connector J6 (SDA pin 4, SCL pin 5; see
+[interface/INTERFACE.md](interface/INTERFACE.md)).
+
+On the hybrid module, the bus is exposed on J2, a row of five SMD test pads on the bottom side, labelled in silkscreen.
+The pads are small (1.8 mm diameter, 2.54 mm pitch) and are meant for pogo pins or a careful fine-tip probe, not a header.
+
+![Hybrid module, bottom side](images/hybrid-bottom.png)
+
+Left to right as seen from the bottom (as in the render): GND, SDA, +3V3, SCL, GND.
+
 ## Absolute pressure
 If you want an absolute pressure sensor, the XGZP6887D appears to be footprint compatible with the XGZP6899D site on the hybrid module. The code should also work, but
 you will need to set your K value according to the datasheet. A dedicated module is another option; see [Sensor modules](#sensor-modules).
