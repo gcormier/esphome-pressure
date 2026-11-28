@@ -7950,18 +7950,7 @@
 			(uuid "6a998ef6-bbf6-4fce-997a-8771cf08882e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector.3dshapes/Connector_SFP_and_Cage.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-		(model "${KIPRJMOD}/HC-SFP-20P--3DModel-STEP-56544.STEP"
+		(model "${KIPRJMOD}/../interface/sensor_module.3dshapes/HC-SFP-20P.STEP"
 			(offset
 				(xyz -6.25 0 0)
 			)

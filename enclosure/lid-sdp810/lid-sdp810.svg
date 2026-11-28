@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210.0mm" height="297.0mm" viewBox="0 0 210.0 297.0" font-family="Helvetica, Arial, sans-serif">
+<rect width="210.0" height="297.0" fill="white"/>
+<rect x="52.5" y="60.0" width="105.0" height="60.0" rx="2" fill="none" stroke="#999" stroke-width="0.25" stroke-dasharray="2 1.5"/>
+<rect x="59.0" y="64.5" width="92.0" height="51.0" fill="none" stroke="black" stroke-width="0.3"/>
+<path d="M102.0 90.0h6M105.0 87.0v6" stroke="#999" stroke-width="0.2"/>
+<circle cx="113.688" cy="107.680" r="3.0" fill="none" stroke="black" stroke-width="0.3"/>
+<path d="M109.188 107.680h9M113.688 103.180v9" stroke="black" stroke-width="0.15"/>
+<circle cx="113.688" cy="107.680" r="0.4" fill="black"/>
+<text x="113.688" y="96.680" font-size="2.6" text-anchor="middle">HIGH</text>
+<text x="113.688" y="99.280" font-size="1.7" text-anchor="middle">x +8.69</text>
+<text x="113.688" y="101.480" font-size="1.7" text-anchor="middle">y +17.68</text>
+<circle cx="126.288" cy="107.680" r="3.0" fill="none" stroke="black" stroke-width="0.3"/>
+<path d="M121.788 107.680h9M126.288 103.180v9" stroke="black" stroke-width="0.15"/>
+<circle cx="126.288" cy="107.680" r="0.4" fill="black"/>
+<text x="126.288" y="96.680" font-size="2.6" text-anchor="middle">LOW</text>
+<text x="126.288" y="99.280" font-size="1.7" text-anchor="middle">x +21.29</text>
+<text x="126.288" y="101.480" font-size="1.7" text-anchor="middle">y +17.68</text>
+<text x="105.0" y="68.5" font-size="2.6" text-anchor="middle">POWER PANEL SIDE (USB, 24VAC)</text>
+<text x="80.0" y="113.0" font-size="2.6" text-anchor="middle">SENSOR PANEL SIDE</text>
+<text transform="translate(148.0 90.0) rotate(90)" font-size="2.6" text-anchor="middle">SFP / MODULE END</text>
+<text x="62.0" y="76.0" font-size="2.2">SDP810 lid template, 1593V</text>
+<text x="62.0" y="79.0" font-size="1.8">Seen from outside (top). Cut on the solid line,</text>
+<text x="62.0" y="81.6" font-size="1.8">drop into the label recess, centre-punch, drill Ø6.</text>
+<text x="62.0" y="84.2" font-size="1.8">Offsets in mm from lid centre (+ right, + down).</text>
+<path d="M55.0 132.0h100M55.0 130.0v4M105.0 130.0v4M155.0 130.0v4" stroke="black" stroke-width="0.3"/>
+<text x="105.0" y="137.0" font-size="2.6" text-anchor="middle">Print at 100 % (no scaling). This bar must measure 100.0 mm.</text>
+<text x="105.0" y="57.0" font-size="2" fill="#777" text-anchor="middle">dashed: lid outer 105 x 60 (reference)   solid: label inlay 92 x 51 (cut line)</text>
+</svg>
