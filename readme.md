@@ -75,16 +75,15 @@ The following are based on feedback from users. If you would like to contribute 
 |3mm ID, 5mm OD silicone| | Too loose! Do not use|
 
 ## I²C access
-The main board no longer has GPIO or I²C headers; the bus (SDA GPIO6, SCL GPIO7, 3.3 V logic) now goes only to the
-sensor module connector (J6, SDA pin 4, SCL pin 5; see [interface/INTERFACE.md](interface/INTERFACE.md)).
+The I²C bus (SDA GPIO6, SCL GPIO7, 3.3 V logic) runs to the sensor module connector J6 (SDA pin 4, SCL pin 5; see
+[interface/INTERFACE.md](interface/INTERFACE.md)).
 
-The hybrid module has a row of bottom-side SMD test pads (J2, 2.54 mm pitch) for pogo pins:
+On the hybrid module, the bus is exposed on J2, a row of five SMD test pads on the bottom side, labelled in silkscreen.
+The pads are small (1.8 mm diameter, 2.54 mm pitch) and are meant for pogo pins or a careful fine-tip probe, not a header.
 
-| Pad | 1 | 2 | 3 | 4 | 5 |
-|-----|---|---|---|---|---|
-| Signal | GND | SCL | +3V3 | SDA | GND |
+![Hybrid module, bottom side](images/hybrid-bottom.png)
 
-Power and ground are symmetric, so a reversed fixture is harmless; it only swaps SDA and SCL.
+Left to right as seen from the bottom (as in the render): GND, SDA, +3V3, SCL, GND.
 
 ## Absolute pressure
 If you want to change the sensor to an absolute pressure sensor, the XGZP6887D appears to be footprint compatible. The code should also work, but 
