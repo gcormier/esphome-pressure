@@ -1619,26 +1619,6 @@
 		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.27 -1.27)
-			(end 0 -1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "06761120-9cfc-4cb8-ba98-43120c9bef98")
-		)
-		(fp_line
-			(start -1.27 0)
-			(end -1.27 -1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "a6d8fc70-48af-4b2d-9b3c-58daeeeb3a60")
-		)
-		(fp_line
 			(start 1.077358 2.11)
 			(end 1.39 2.11)
 			(stroke
@@ -2525,9 +2505,31 @@
 		(uuid "fecc1101-e5be-4493-bbd8-b5d0d7c2342e")
 	)
 	(gr_text "SCL"
-		(at 130.8 70.15 0)
+		(at 129.3 72.39 90)
 		(layer "F.SilkS")
-		(uuid "90f1c41a-a203-49e1-a737-568df14afc64")
+		(uuid "e639f8c0-d231-480c-8e5c-816943b58eee")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "SDA"
+		(at 129.3 74.93 90)
+		(layer "F.SilkS")
+		(uuid "99eb26e4-dc3b-4381-8168-011685120842")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "3V3"
+		(at 129.3 77.47 90)
+		(layer "F.SilkS")
+		(uuid "3ba73d61-91b5-488c-9955-48f4e5844ebf")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -2536,26 +2538,14 @@
 		)
 	)
 	(gr_text "GND"
-		(at 130.8 82.3 0)
+		(at 129.3 80.01 90)
 		(layer "F.SilkS")
-		(uuid "363c8786-092a-4d37-a008-fe2223f67af8")
+		(uuid "3e230943-284f-4a78-9c35-65f6fe4e8099")
 		(effects
 			(font
 				(size 0.8 0.8)
 				(thickness 0.12)
 			)
-		)
-	)
-	(gr_text "JLCJLCJLCJLC"
-		(at 103.6 76.8 -0)
-		(layer "F.SilkS")
-		(uuid "9d336b3a-2191-4eb9-aecf-fd4d35006783")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.15)
-			)
-			(justify left bottom)
 		)
 	)
 	(gr_text "GND"
