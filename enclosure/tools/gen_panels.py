@@ -88,12 +88,14 @@ USB_X = 165.189306
 USB_ZC = MAIN_TOP + 3.31 / 2
 USB_CUT_W, USB_CUT_H = 12.8, 7.0     # clears a USB-C plug overmold of 12.35 x 6.5 (spec max)
 
-# XGZP6899D (U2 on hybrid at 108.5, 76.2, rot 0): ports leave the -Y side of the body,
+# XGZP6899D (U2 on hybrid at 108.5, 73.2, rot 0; 3 mm off the centreline toward the hose
+# side so the barbs reach through the panel): ports leave the -Y side of the body,
 # P1 (HP) at local x +2, P2 (LP) at local x -2, tips at local y -12.5.
 # Port axis heights above the module top, from modules/hybrid/6899.STEP: P1 1.1, P2 6.9;
 # barb max dia 3.0, tube dia 2.2.
-P1 = mod2main(108.5 + 2, 76.2 - 12.5)
-P2 = mod2main(108.5 - 2, 76.2 - 12.5)
+U2_Y = 73.2
+P1 = mod2main(108.5 + 2, U2_Y - 12.5)
+P2 = mod2main(108.5 - 2, U2_Y - 12.5)
 P1_Z = MODULE_TOP + 1.1
 P2_Z = MODULE_TOP + 6.9
 HOSE_HOLE_D = 5.0    # for 2 x 4 mm silicone tube pushed through onto the barb

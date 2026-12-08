@@ -33,7 +33,7 @@ notes, for review.
 | PCB screws | 4 x #4 x 1/4" self-tapping, Hammond **1593ATS50** (pack of 50) |
 | Cover screws | 2 x #4 x 3/4" self-tapping, supplied with the box (spares: 1593QS100 / 1593QS100BK) |
 | Panels | 2 x this folder's PCBs, 1.6 mm FR4 (or the stock panel on the sensor end, see above) |
-| Hoses (XGZP6899D) | 2 x silicone tube, 2 mm ID / 4 mm OD, pushed through the panel onto the 3 mm barbs |
+| Hoses (XGZP6899D) | 2 x silicone tube, 2 mm ID / 4 mm OD, pushed onto the 3 mm barbs where they stick out through the panel |
 
 ## Fabrication
 
@@ -109,8 +109,8 @@ Main PCB top is at z = 7.05 and the module top at z = 10.6.
      That is why their cutouts are close-fitting rectangles.
    - The USB-C receptacle face ends up **2.0 mm behind the outside face**, so the plug overmold
      has to enter the panel. That is why its cutout is large.
-   - The XGZP6899D barb tips end up **1.35 mm into the panel thickness**. They don't reach the
-     outside, so the hose is pushed through the hole onto the barb.
+   - The XGZP6899D barb tips end up **2.55 mm proud of the outside face** (U2 sits 3 mm off the
+     module centreline toward this panel), so the hose goes onto the barb from outside the box.
 4. **Module height:** the module card bottom is 2.55 mm above the carrier top. INTERFACE.md gives
    2.5 mm nuts and about 2.6 mm from the SFP STEP; 2.55 is the midpoint. That gives a module top
    at z = 10.6. Stack tolerance (nuts, SFP seating, sensor reflow) is why the hose holes are 5.0
