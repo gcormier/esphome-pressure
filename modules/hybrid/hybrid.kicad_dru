@@ -6,3 +6,9 @@
 	(constraint courtyard_clearance)
 	(severity ignore)
 	(condition "A.Reference == 'U?' && B.Reference == 'U?'"))
+
+# Same reason: U2's outline sits on U1's outline and pads (clipped at the pads by the mask).
+(rule "alternate_sensor_site_silk"
+	(constraint silk_clearance)
+	(severity ignore)
+	(condition "A.Reference == 'U?' && B.Reference == 'U?'"))

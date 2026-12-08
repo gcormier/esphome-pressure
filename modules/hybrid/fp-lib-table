@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "sensor_module")(type "KiCad")(uri "${KIPRJMOD}/../../interface/sensor_module.pretty")(options "")(descr ""))
 
-  (lib (name "sdp810") (type "KiCad") (uri "${KIPRJMOD}/sdp810.pretty") (options "") (descr "")))
+  (lib (name "sdp810") (type "KiCad") (uri "${KIPRJMOD}/sdp810.pretty") (options "") (descr ""))
+  (lib (name "hybrid") (type "KiCad") (uri "${KIPRJMOD}/hybrid.pretty") (options "") (descr "Hybrid module local footprints")))

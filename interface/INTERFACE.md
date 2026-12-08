@@ -86,7 +86,9 @@ lines up with the footprints.
 Like M.2, modules come in a few lengths on a 10 mm grid. All positions are measured
 from the tongue shoulder, on the centreline.
 
-- Length **L = 10k + 2.5 mm**, shoulder to far edge.
+- Length **L = 10k + 2.5 mm**, shoulder to far edge. A module may run past L (an
+  overhang beyond its end hole, e.g. for a connector) as long as it clears the carrier's
+  parts below; the end hole stays at L − 2.5 mm and the size class is unchanged.
 - One M2 end hole (2.2 mm, NPTH) at **L − 2.5 mm** on the centreline, plus H2.
 - **Bottom keepout:** at every carrier nut position short of its own end hole (10 and
   34 mm, see Carrier standoffs), a module keeps a Ø6 mm area on B.Cu/B side free of
@@ -109,7 +111,7 @@ from the tongue shoulder, on the centreline.
 |------|---------|-------------|------------|
 | L22  | 22.5 mm | 20 mm       |            |
 | L32  | 32.5 mm | 30 mm       | (no carrier has a 30 mm nut since v3) |
-| L42  | 42.5 mm | 40 mm       | hybrid     |
+| L42  | 42.5 mm | 40 mm       | hybrid (far edge at 49 mm for its I²C header) |
 
 ### Carrier standoffs
 
